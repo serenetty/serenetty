@@ -42,18 +42,3 @@ I've built my share of web and mobile apps, but I keep coming back to low-level 
     <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=serenetty&layout=compact&hide_border=true&bg_color=00000000" alt="Top languages" />
   </picture>
 </p>
-
-### Coding activity
-
-<sub>Last 30 days, tracked with Wakapi</sub>
-
-<!--START_SECTION:waka-->
-
-```txt
-Tex             2 hrs 38 mins         🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   20.02 %
-Python          2 hrs 16 mins         🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   17.19 %
-Lua             0 hrs 58 mins         🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   07.34 %
-Json            0 hrs 57 mins         🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   07.24 %
-```
-
-<!--END_SECTION:waka-->
