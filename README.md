@@ -3,7 +3,7 @@
 <h1>Hi, I'm Sirine</h1>
 
 <a href="https://github.com/serenetty">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1000&center=true&vCenter=true&width=480&lines=Security+engineer;Cryptography+enthusiast;Low-level+systems+tinkerer" alt="Security engineer · Cryptography enthusiast · Low-level systems tinkerer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1000&center=true&vCenter=true&width=480&lines=Security+engineer;ML+for+security;Systems+engineering" alt="Security engineer · ML for security · Systems engineering" />
 </a>
 
 </div>
