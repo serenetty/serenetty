@@ -1,6 +1,6 @@
 ## About Me
 
-Systems engineer, focused on backend, DevOps and security.
+Systems engineer, focused on DevOps, cloud and security.
 
 I love FOSS, Linux and figuring out how things work.
 
